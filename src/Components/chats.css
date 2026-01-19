@@ -1,0 +1,43 @@
+.chats {
+    display: flex;
+    position: relative;
+}
+
+.terms {
+    margin-left: 640px;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 540px;
+    color: rgb(113, 103, 103);
+}
+.terms:hover {
+    text-decoration: underline;
+}
+
+.open {
+    margin-left: -300px;
+    position: relative;
+    display: flex;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    margin-top: 600px;
+    color: rgb(113, 103, 103);
+}
+
+.disclaimer {
+    margin-left: -300px;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    margin-top: 630px;
+    color: rgb(113, 103, 103);
+}
+
+.disclaimer:hover {
+    text-decoration: underline;
+}

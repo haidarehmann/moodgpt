@@ -1,0 +1,159 @@
+.arrange {
+    display: flex;
+    position: relative;
+}
+
+.grid2 {
+    width: 60px;
+    height: 50px;
+    position: relative;
+    background: black;
+    margin-top: 60px;
+    margin-left: 630px;
+    border-radius: 5px;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border: solid black;
+}
+
+.grid2::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    border: black solid;
+    transform: translateX(-50%);
+}
+
+
+.grid2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    border: black solid;
+    transform: translateY(-50%);
+}
+
+
+.emotion2 {
+    width: 50%;
+    height: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+    background: none;
+}
+
+
+
+.angry2 {
+    background-color: #ff4d4d;
+}
+
+.happy2 {
+    background-color: #ffb700;
+
+}
+
+.sad2 {
+    background-color: #9747ff;
+
+}
+
+.cute2 {
+    background-color: #2ecc71;
+
+}
+
+.tail2 {
+    position: absolute;
+    bottom: -11px;
+    left: 4px;
+    width: 0;
+    height: 0;
+    border-left: 0px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 12px solid #9747ff;
+    z-index: 1;
+}
+
+
+.tail2::before {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 4px;
+    width: 0;
+    height: 14px;
+    border: 2px solid black;
+    z-index: 0;
+    transform: rotate(36deg);
+}
+
+.tail2::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: -1px;
+    width: 0;
+    height: 10px;
+    border: 2px solid black;
+    z-index: 0;
+    transform: rotate(-6deg);
+}
+
+.face2 {
+    font-size: 13px;
+    line-height: 1;
+}
+
+.design {
+    text-align: justify;
+    font-size: 25px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    margin-top: 70px;
+    margin-left: 30px;
+}
+
+.text {
+    position: relative;
+    font-family: 'Times New Roman', serif;
+}
+
+.chat1 {
+    margin-left: -550px;
+    font-size: 45px;
+    margin-top: 155px;
+    font-family: 'Times New Roman', serif;
+}
+
+.chat2 {
+    margin-left: -225px;
+    font-size: 45px;
+    font-family: 'Times New Roman', serif;
+    margin-top: 0px;
+}
+
+.vibe {
+    margin-left: -400px;
+    font-size: 23px;
+    font-family: 'Times New Roman', serif;
+    margin-top: 20px;
+    color: rgb(179, 172, 172);
+}
+
+.choose {
+    margin-left: -305px;
+    font-size: 35px;
+    font-family: 'Times New Roman', serif;
+    margin-top: 35px;
+}
